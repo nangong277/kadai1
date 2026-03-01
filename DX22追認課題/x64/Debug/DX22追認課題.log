@@ -1,0 +1,21 @@
+﻿  keyboard.cpp
+C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\debugPrintf.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“keyboard.cpp”)
+  
+  main.cpp
+  polygon.cpp
+  renderer.cpp
+C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\renderer.cpp(89,11): warning C4101: “worldViewProjection”: 未引用的局部变量
+  sprite.cpp
+  正在生成代码...
+DirectXTex_Debug.lib(DirectXTexImage.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexImage.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexWIC.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexWIC.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexD3D11.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexD3D11.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexUtil.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexUtil.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexConvert.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexConvert.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexCompress.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexCompress.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(DirectXTexMipMaps.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(DirectXTexMipMaps.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(BC.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(BC.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(BC4BC5.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(BC4BC5.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+DirectXTex_Debug.lib(BC6HBC7.obj) : warning LNK4099: 未找到 PDB“DirectXTex.pdb”(使用“DirectXTex_Debug.lib(BC6HBC7.obj)”或在“C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DirectXTex.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+  DX22追認課題.vcxproj -> C:\Users\nango\Downloads\DX22追認配布用\DX22捛擣攝晍梡\DX22捛擣壽戣\x64\Debug\DX22追認課題.exe
